@@ -1,6 +1,6 @@
 ### Tobias Penzkofer
 
-Radiologist at Charité – Universitätsmedizin Berlin, working on quantitative imaging and AI for clinical radiology at the [Quantitative Imaging Lab](https://www.qilab.org). Outside the reading room I write software: mostly native macOS apps and terminal tools, and fixes for problems I've had to debug myself.
+Radiologist working on quantitative imaging and AI for clinical radiology at the [Quantitative Imaging Lab](https://www.qilab.org). Outside the reading room I write software: mostly native macOS apps and terminal tools, and fixes for problems I've had to debug myself.
 
 ---
 
